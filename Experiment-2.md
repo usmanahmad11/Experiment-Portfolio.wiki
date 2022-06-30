@@ -70,11 +70,11 @@ The model.fit() function of Keras will start the training of the model. It takes
 
 It takes some time to train the model. After training, we save the weights and model definition in the ‘mnist.h5’ file.
 
-hist = model.fit(x_train, y_train,batch_size=batch_size,epochs=epochs,verbose=1,validation_data=(x_test, y_test))
-print("The model has successfully trained")
+`hist = model.fit(x_train, y_train,batch_size=batch_size,epochs=epochs,verbose=1,validation_data=(x_test, y_test))`
+`print("The model has successfully trained")`
 
-model.save('mnist.h5')
-print("Saving the model as mnist.h5")
+`model.save('mnist.h5')`
+`print("Saving the model as mnist.h5")`
 
 ### Evaluate the model
 We have 10,000 images in our dataset which will be used to evaluate how good our model works. The testing data was not involved in the training of the data therefore, it is new data for our model. The MNIST dataset is well balanced so we can get around 99% accuracy.
