@@ -82,6 +82,7 @@ print('Test loss:', score[0])
 print('Test accuracy:', score[1])
 
 ###Create GUI to predict digits
+
 Now for the GUI, we have created a new file in which we build an interactive window to draw digits on canvas and with a button, we can recognize the digit. The Tkinter library comes in the Python standard library. We have created a function predict_digit() that takes the image as input and then uses the trained model to predict the digit.
 
 Then we create the App class which is responsible for building the GUI for our app. We create a canvas where we can draw by capturing the mouse event and with a button, we trigger the predict_digit() function and display the results.
@@ -147,8 +148,8 @@ class App(tk.Tk):
         r=8
         self.canvas.create_oval(self.x-r, self.y-r, self.x + r, self.y + r, fill='black')
 
-app = App()
-mainloop()
+  app = App()
+  mainloop()
 Summary
 In this project, you have successfully built a Python deep learning project on a handwritten digit recognition app. You have built and trained the Convolutional neural network which is very effective for image classification purposes. Later on, You build the GUI where we draw a digit on the canvas then you classify the digit and show the results.
 
