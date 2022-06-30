@@ -15,17 +15,17 @@ This is probably one of the most popular datasets among machine learning and dee
 
 ### Import the libraries and load the dataset
 First, we are going to import all the modules that we are going to need for training our model. The Keras library already contains some datasets and MNIST is one of them. So we can easily import the dataset and start working with it. The mnist.load_data() method returns us the training data, its labels and also the testing data and its labels.
-import keras
-from keras.datasets import mnist
-from keras.models import Sequential
-from keras.layers import Dense, Dropout, Flatten
-from keras.layers import Conv2D, MaxPooling2D
-from keras import backend as K
+`import keras`
+`from keras.datasets import mnist`
+`from keras.models import Sequential`
+`from keras.layers import Dense, Dropout, Flatten`
+`from keras.layers import Conv2D, MaxPooling2D`
+`from keras import backend as K`
 
-# the data, split between train and test sets
-(x_train, y_train), (x_test, y_test) = mnist.load_data()
+`# the data, split between train and test sets`
+`(x_train, y_train), (x_test, y_test) = mnist.load_data()`
 
-print(x_train.shape, y_train.shape)
+`print(x_train.shape, y_train.shape)`
 
 ### Preprocess the data
 The image data cannot be fed directly into the model so we need to perform some operations and process the data to make it ready for our neural network. The dimension of the training data is (60000,28,28). The CNN model will require one more dimension so we reshape the matrix to shape (60000,28,28,1).
