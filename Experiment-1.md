@@ -27,7 +27,7 @@ Before proceeding ahead, please download the project source code: [Face Mask Det
 * import numpy as np
 
 ### Build the neural network
-![Neural Network](https://drive.google.com/file/d/1B6oh0p5QW3JRQGR2GuzN_5TbfFEUuRL3/view?usp=sharing)
+[Neural Network](https://drive.google.com/file/d/1B6oh0p5QW3JRQGR2GuzN_5TbfFEUuRL3/view?usp=sharing)
 
 ###  Image Data Generation/Augmentation:
 TRAINING_DIR = "./train"
