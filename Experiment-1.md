@@ -124,9 +124,9 @@ while True:
     if key == 27: 
         break
 
-cap.release()
+    cap.release()
 
-cv2.destroyAllWindows()
+    cv2.destroyAllWindows()
 
 ### Run the project and observe the model performance
 
