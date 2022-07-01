@@ -1,1 +1,0 @@
-**Real-Time Face Mask Detector with Python**
