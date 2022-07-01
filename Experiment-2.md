@@ -148,9 +148,11 @@ class App(tk.Tk):
         r=8
         self.canvas.create_oval(self.x-r, self.y-r, self.x + r, self.y + r, fill='black')
 
-  app = App()
-  mainloop()
-Summary
+        app = App()
+        mainloop()
+
+
+###Summary
 In this project, you have successfully built a Python deep learning project on a handwritten digit recognition app. You have built and trained the Convolutional neural network which is very effective for image classification purposes. Later on, You build the GUI where we draw a digit on the canvas then you classify the digit and show the results.
 
 
