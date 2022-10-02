@@ -7,6 +7,12 @@ In this notebook, following process is adopted:
 * Step3: Detect Faces in testing data using SSD Face Detector.
 * Step4: By using the trained classifier, classify the detected faces.
 
+## [Caffe Face Detector (OpenCV Pre-trained Model)](https://www.kaggle.com/datasets/sambitmukherjee/caffe-face-detector-opencv-pretrained-model)
+
+## [Face Mask Detection Dataset](https://www.kaggle.com/datasets/wobotintelligence/face-mask-detection-dataset)
+
+
+
 ## Content
 1.[Importing Libraries and Directories](#section-one)
 2.[What is SSD?](#section-two)
