@@ -255,13 +255,11 @@ sns.countplot(p)
 
 
 
-    <matplotlib.axes._subplots.AxesSubplot at 0x7f1b0eb8c6d0>
 
 
 
 
     
-![png](output_17_1.png)
     
 
 
@@ -525,8 +523,7 @@ plt.show()
 ```
 
 
-    
-![png](output_31_0.png)
+
     
 
 
@@ -543,7 +540,6 @@ plt.show()
 
 
     
-![png](output_32_0.png)
     
 
 
@@ -610,9 +606,6 @@ for j,im in enumerate(test_images):
 plt.show()
 ```
 
-
-    
-![png](output_38_0.png)
     
 
 
