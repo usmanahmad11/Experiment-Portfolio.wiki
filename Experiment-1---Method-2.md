@@ -6,10 +6,10 @@ In this notebook, following process is adopted:
 * Step2: Train the classifier to classify faces into mask or non-mask labels.
 * Step3: Detect Faces in testing data using SSD Face Detector.
 * Step4: By using the trained classifier, classify the detected faces.
+# DATASETS
+ ## [Caffe Face Detector (OpenCV Pre-trained Model)](https://www.kaggle.com/datasets/sambitmukherjee/caffe-face-detector-opencv-pretrained-model)
 
-## [Caffe Face Detector (OpenCV Pre-trained Model)](https://www.kaggle.com/datasets/sambitmukherjee/caffe-face-detector-opencv-pretrained-model)
-
-## [Face Mask Detection Dataset](https://www.kaggle.com/datasets/wobotintelligence/face-mask-detection-dataset)
+ ## [Face Mask Detection Dataset](https://www.kaggle.com/datasets/wobotintelligence/face-mask-detection-dataset)
 
 
 
