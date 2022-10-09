@@ -12,9 +12,9 @@ Iris flower classification is a very popular machine-learning project. The iris 
 ### Steps 
 * Load the data
 * Analyze and visualize the dataset
-* Model training.
-* Model Evaluation.
-* Testing the model.
+* Model training
+* Model Evaluation
+* Testing the model
 
 
 #### 1. Load the Data
@@ -22,14 +22,19 @@ To load the dataset you need to use an online dataset repository using  Scikit-l
 * from sklearn import datasets
 * dataset = datasets.load_iris()
 
-2. Analyze and visualize the dataset
+#### 2. Analyze and visualize the dataset
 * Analyze the dataset using matplotlib.pyplot and pandas library. 
 * Make plots and graphs of the dataset.
 
-3. Model training
+#### 3. Model training
 * You can use the Logistic Regression algorithm for the classification of the flowers.
 `from sklearn.linear_model import LogisticRegression
- model = LogisticRegression()`
+ model = LogisticRegression()
+ model.fit(X_train, y_train)`
+
+#### 4.  Model Evaluation
+`model.score(X_test, y_test)`
+
 
 
 
