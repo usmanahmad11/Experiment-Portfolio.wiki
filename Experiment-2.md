@@ -14,7 +14,7 @@ Iris flower classification is a very popular machine-learning project. The iris 
 * Analyze and visualize the dataset
 * Model training
 * Model Evaluation
-* Testing the model
+
 
 
 #### 1. Load the Data
