@@ -567,55 +567,7 @@ print(len(df_test["name"]),len(df_test["name"].unique()))
 test_images = ['1114.png','1504.jpg', '0072.jpg','0012.jpg','0353.jpg','1374.jpg']
 ```
 
-* Gamma Correction for making the image appear in more light.**(Gamma = 2)**
-* blobFromImage creates 4-dimensional blob from image. Optionally resizes and crops image from center, subtract mean values, scales values by scalefactor, swap Blue and Red channels. [Refer OpenCV documentation]
-* The blob is passed through the SSD network and detections are made with some confidence score.
-* Define a threshold confidence score, above which the detection will be considered as a candidate of being a face. (In this case **confidence threshold = 0.2**)
-* All the detections that qualify the confidence score are then passed to the architecture for classification into mask or non-mask image.
 
-
-```python
-gamma = 2.0
-fig = plt.figure(figsize = (14,14))
-rows = 3
-cols = 2
-axes = []
-assign = {'0':'Mask','1':"No Mask"}
-for j,im in enumerate(test_images):
-    image =  cv2.imread(os.path.join(image_directory,im),1)
-    image =  adjust_gamma(image, gamma=gamma)
-    (h, w) = image.shape[:2]
-    blob = cv2.dnn.blobFromImage(cv2.resize(image, (300,300)), 1.0, (300, 300), (104.0, 177.0, 123.0))
-    cvNet.setInput(blob)
-    detections = cvNet.forward()
-    for i in range(0, detections.shape[2]):
-        try:
-            box = detections[0, 0, i, 3:7] * np.array([w, h, w, h])
-            (startX, startY, endX, endY) = box.astype("int")
-            frame = image[startY:endY, startX:endX]
-            confidence = detections[0, 0, i, 2]
-            if confidence > 0.2:
-                im = cv2.resize(frame,(img_size,img_size))
-                im = np.array(im)/255.0
-                im = im.reshape(1,124,124,3)
-                result = model.predict(im)
-                if result>0.5:
-                    label_Y = 1
-                else:
-                    label_Y = 0
-                cv2.rectangle(image, (startX, startY), (endX, endY), (0, 0, 255), 2)
-                cv2.putText(image,assign[str(label_Y)] , (startX, startY-10), cv2.FONT_HERSHEY_SIMPLEX, 1.5, (36,255,12), 2)
-        
-        except:pass
-    axes.append(fig.add_subplot(rows, cols, j+1))
-    plt.imshow(cv2.cvtColor(image, cv2.COLOR_BGR2RGB))
-plt.show()
-```
-
-    
-
-
-<a id="section-eight"></a>
 ## Conclusion
 By analyzing the results it can be observed that the whole system works well for faces that have spatial dominance i.e. in image at (1,1), (1,2) and (2,1) but fails in case of (2,2) where the faces are small and occupy less space in the overall image. **To get better results, different image preprocessing techniques can be used, or confidence threshold can be kept lower, or one can try different blob size.**
 
