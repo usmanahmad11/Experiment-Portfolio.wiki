@@ -19,8 +19,8 @@ Iris flower classification is a very popular machine-learning project. The iris 
 
 #### Load the Data
 To load the dataset you need to use an online dataset repository using  Scikit-learn – 0.24.2 library.
-from sklearn import datasets
-dataset = iris = [datasets.load_iris](https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_iris.html#sklearn.datasets.load_iris)()
+*from sklearn import datasets
+dataset = datasets.load_iris()
 
 
 
