@@ -28,9 +28,11 @@ To load the dataset you need to use an online dataset repository using  Scikit-l
 
 #### 3. Model training
 * You can use the Logistic Regression algorithm for the classification of the flowers.
-`from sklearn.linear_model import LogisticRegression
+```python
+from sklearn.linear_model import LogisticRegression
  model = LogisticRegression()
- model.fit(X_train, y_train)`
+ model.fit(X_train, y_train)
+```
 
 #### 4.  Model Evaluation
 `model.score(X_test, y_test)`
