@@ -36,6 +36,7 @@ from sklearn.linear_model import LogisticRegression
 
 #### 4.  Model Evaluation
 `model.score(X_test, y_test)`
+* Create a **heatmap **confusion matrix for the model accuracy. 
 
 
 
