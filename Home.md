@@ -1,4 +1,4 @@
-### # **Welcome to the Experiment-Portfolio **
+## Welcome to the Experiment-Portfolio 
 
 You have to complete at least three projects from the list given below. Students completing more than three projects will be awarded additional marks.
 
