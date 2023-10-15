@@ -16,13 +16,15 @@ Apply data analysis functions below:
 * data.describe()
 * data.shape
 
-## 4. Split Data into Training and Testing
+## 4. Data Visualisation using Matplotlib
+
+## 5. Split Data into Training and Testing
 Use train_test_split class from sklearn library
 
 
-## 5. Build Model/ Model Training
+## 6. Build Model/ Model Training
 Build the model and train it using sklearn library
 
-## 6. Model Evaluation
+## 7. Model Evaluation
 
 Evaluate the model using accuaracy_score 
