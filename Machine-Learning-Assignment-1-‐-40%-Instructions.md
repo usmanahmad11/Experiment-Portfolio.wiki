@@ -24,3 +24,21 @@ You must complete **two exercises** as outlined below.
 - Apply at least one regression algorithm (e.g., **Linear Regression, Ridge/Lasso Regression, Decision Tree Regression**).  
 - Clearly describe data preprocessing steps
 
+## Exercise 2 – Classification Task  
+
+### Dataset Selection:
+- Choose a dataset suitable for classification (predicting categorical labels).  
+- Examples: spam detection, disease diagnosis, image recognition, customer churn prediction, etc.  
+- Dataset must contain at least **500 records** and **2+ classes**.  
+
+### Algorithm Implementation:
+- Apply at least one classification algorithm (e.g., **Logistic Regression, Decision Tree, Random Forest, SVM, k-NN**).  
+- Explain preprocessing (e.g., handling imbalance, encoding, scaling).  
+
+### Evaluation:
+- Use suitable metrics: **Accuracy, Precision, Recall, F1-score, Confusion Matrix**.  
+- Discuss limitations such as class imbalance or overfitting.  
+
+### Deliverables:
+- A written report including dataset description, preprocessing, model implementation, results, and interpretation.  
+- Visualisations (confusion matrix, ROC curve, precision-recall curve).
