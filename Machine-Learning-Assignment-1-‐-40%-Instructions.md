@@ -1,4 +1,4 @@
-## Experiment-Portfolio 
+# Assignment: Machine Learning (Level 6)
 
 ## Overview
 
@@ -18,11 +18,21 @@ You must complete **two exercises** as outlined below.
 ### Dataset Selection:
 - Choose a dataset suitable for regression (predicting a continuous numeric value).  
 - Examples: predicting house prices, car fuel efficiency, medical test results, etc.  
-- Dataset must contain at least **500 records**.  
+- Dataset must contain at least **500 records** and **5+ features**.  
 
 ### Algorithm Implementation:
 - Apply at least one regression algorithm (e.g., **Linear Regression, Ridge/Lasso Regression, Decision Tree Regression**).  
-- Clearly describe data preprocessing steps
+- Clearly describe data preprocessing steps (handling missing values, scaling, encoding).  
+
+### Evaluation:
+- Use appropriate evaluation metrics: **Mean Absolute Error (MAE), Mean Squared Error (MSE), R² score**.  
+- Compare training vs. testing performance to assess generalisation.  
+
+### Deliverables:
+- A written report including dataset description, preprocessing, model implementation, results, and interpretation.  
+- Visualisations (scatter plots, predicted vs. actual values, error distribution).  
+
+---
 
 ## Exercise 2 – Classification Task  
 
@@ -41,4 +51,4 @@ You must complete **two exercises** as outlined below.
 
 ### Deliverables:
 - A written report including dataset description, preprocessing, model implementation, results, and interpretation.  
-- Visualisations (confusion matrix, ROC curve, precision-recall curve).
+- Visualisations (confusion matrix, ROC curve, precision-recall curve).  
