@@ -29,7 +29,7 @@ You must complete **two exercises** as outlined below.
 - Compare training vs. testing performance to assess generalisation.  
 
 ### Deliverables:
-- A written report including dataset description, preprocessing, model implementation, results, and interpretation.  
+- Complete a notebook having a written summary of 300-500 words of all the code, including dataset description, preprocessing, model implementation, results, and interpretation.  
 - Visualisations (scatter plots, predicted vs. actual values, error distribution).  
 
 ---
@@ -50,5 +50,5 @@ You must complete **two exercises** as outlined below.
 - Discuss limitations such as class imbalance or overfitting.  
 
 ### Deliverables:
-- A written report including dataset description, preprocessing, model implementation, results, and interpretation.  
+- Complete a notebook having a written summary of 300-500 words of all the code, including dataset description, preprocessing, model implementation, results, and interpretation.    
 - Visualisations (confusion matrix, ROC curve, precision-recall curve).  
