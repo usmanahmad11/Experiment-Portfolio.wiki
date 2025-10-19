@@ -21,7 +21,7 @@ You must complete **two exercises** as outlined below.
 - Dataset must contain at least **500 records** and **5+ features**.  
 
 ### Algorithm Implementation:
-- Apply at least one regression algorithm (e.g., **Linear Regression, Ridge/Lasso Regression, Decision Tree Regression**).  
+- Apply at least one regression algorithm - Linear Regression 
 - Clearly describe data preprocessing steps (handling missing values, scaling, encoding).  
 
 ### Evaluation:
